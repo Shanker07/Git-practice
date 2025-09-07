@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'git_first';
-  gay="Sey Rem Sey Rem"
+  gay="Sey Rem Sey Rem Gay Rem"
 }
